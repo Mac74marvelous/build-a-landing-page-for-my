@@ -4,5 +4,18 @@
   "createdAt": "2026-12-16T17:17:33.734Z",
   "filename": "e0904b3a-3129-4b45-afe5-63378ccc4493.json",
   "geminiStarted": false,
-  "messages": []
+  "messages": [
+    {
+      "id": "0b01f2e5-6df1-43cf-817a-26d7482d4354",
+      "role": "user",
+      "content": "Fix the bugs you can find",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-16T17:18:34.475Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
